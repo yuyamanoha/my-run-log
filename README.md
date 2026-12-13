@@ -4,7 +4,7 @@
 
 ## 始め方（GitHub・おすすめ）
 
-1. 右上の「Use this template」→「Create a new repository」を押す
+1. GitHub にログインし、「Use this template」→「Create a new repository」を押す（ログインしないとボタンが出ません）
 2. 名前を決め、**必ず「Private（非公開）」を選んで**作る
 3. claude.ai/code を開いて GitHub とつなぎ、作ったリポジトリを選ぶ
 4. 「セットアップを始めて」と送る
