@@ -4,8 +4,9 @@
 
 ## 始め方（GitHub・おすすめ）
 
-1. GitHub にログインし、「Use this template」→「Create a new repository」を押す（ログインしないとボタンが出ません）
-2. 名前を決め、**必ず「Private（非公開）」を選んで**作る
+1. GitHub にログインし、[このリンクから自分用に複製する](https://github.com/new?template_owner=yuyamanoha&template_name=my-run-log&name=my-run-log&visibility=private)
+2. 「Choose visibility」が**「Private」になっているか確かめて**、「Create repository」を押す
+   （「Use this template」から作ると「Public（公開）」が選ばれています。必ず Private に変えてください）
 3. claude.ai/code を開いて GitHub とつなぎ、作ったリポジトリを選ぶ
 4. 「セットアップを始めて」と送る
 
